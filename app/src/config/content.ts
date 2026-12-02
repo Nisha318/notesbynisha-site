@@ -114,12 +114,11 @@ export const projects: Project[] = [
     repo: "operation-sentinel",
   },
   {
-    title: "Operation Aegis",
+    title: "Cloud Network Segmentation",
     description:
-      "DevSecOps capstone on a FastAPI demo banking app, with security gates for code and dependency scanning built and the remaining phases underway.",
-    tags: ["GitHub Actions", "Semgrep", "Trivy", "CodeQL"],
-    repo: "operation-aegis",
-    status: "In progress",
+      "Policy-driven AWS network segmentation. Allowed flows are written as policy, validated against guardrails, and translated into Terraform security group rules.",
+    tags: ["Terraform", "Python", "Policy as Code", "MITRE ATT&CK"],
+    repo: "cloud-network-segmentation",
   },
   {
     title: "From Docker to EKS",
@@ -129,11 +128,12 @@ export const projects: Project[] = [
     repo: "container-security-progression",
   },
   {
-    title: "Cloud Network Segmentation",
+    title: "Operation Aegis",
     description:
-      "Policy-driven AWS network segmentation. Allowed flows are written as policy, validated against guardrails, and translated into Terraform security group rules.",
-    tags: ["Terraform", "Python", "Policy as Code", "MITRE ATT&CK"],
-    repo: "cloud-network-segmentation",
+      "DevSecOps capstone on a FastAPI demo banking app, with security gates for code and dependency scanning built and the remaining phases underway.",
+    tags: ["GitHub Actions", "Semgrep", "Trivy", "CodeQL"],
+    repo: "operation-aegis",
+    status: "In progress",
   },
   {
     title: "AWS Config Auto-Remediation",
