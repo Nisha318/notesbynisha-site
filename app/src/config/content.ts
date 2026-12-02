@@ -104,13 +104,14 @@ export type Project = {
   status?: "Complete" | "In progress";
 };
 
+// Every card here links to a public repository.
 export const projects: Project[] = [
   {
-    title: "From Docker to EKS",
+    title: "Operation Sentinel",
     description:
-      "Stage-by-stage container security build from local Docker through managed Kubernetes, with Trivy scanning and NIST 800-53 mapping at each layer.",
-    tags: ["Docker", "EKS", "Trivy", "OpenTofu", "GitHub Actions"],
-    repo: "container-security-progression",
+      "Self-healing AWS environment for a fictional financial firm that detects, quarantines, and audits over-privileged IAM roles and public S3 buckets the moment they appear.",
+    tags: ["Terraform", "EventBridge", "Lambda", "CloudTrail", "OPA", "Checkov"],
+    repo: "operation-sentinel",
   },
   {
     title: "Operation Aegis",
@@ -119,6 +120,27 @@ export const projects: Project[] = [
     tags: ["GitHub Actions", "Semgrep", "Trivy", "CodeQL"],
     repo: "operation-aegis",
     status: "In progress",
+  },
+  {
+    title: "From Docker to EKS",
+    description:
+      "Stage-by-stage container security build from local Docker through managed Kubernetes, with Trivy scanning and NIST 800-53 mapping at each layer.",
+    tags: ["Docker", "EKS", "Trivy", "OpenTofu", "GitHub Actions"],
+    repo: "container-security-progression",
+  },
+  {
+    title: "Cloud Network Segmentation",
+    description:
+      "Policy-driven AWS network segmentation. Allowed flows are written as policy, validated against guardrails, and translated into Terraform security group rules.",
+    tags: ["Terraform", "Python", "Policy as Code", "MITRE ATT&CK"],
+    repo: "cloud-network-segmentation",
+  },
+  {
+    title: "AWS Config Auto-Remediation",
+    description:
+      "AWS Config and Lambda remediation that revokes security group rules exposing SSH or RDP to the internet, mapped to NIST AC-4, CA-7, and SC-7.",
+    tags: ["AWS Config", "Lambda", "CloudFormation", "NIST 800-53"],
+    repo: "config-auto-revoke-sg",
   },
   {
     title: "Terraform Flask Lab",
@@ -136,7 +158,18 @@ export const projects: Project[] = [
     repo: "app-vuln-scanning",
     status: "Complete",
   },
-  // The four below are not public yet. Add `repo` back when each one is.
+  {
+    title: "Container Image Scanning Pipeline",
+    description:
+      "CI workflow that scans container images with Trivy, enforces a vulnerability threshold, and produces SBOM and SAST reports for review.",
+    tags: ["Trivy", "Syft", "Semgrep", "GitHub Actions"],
+    repo: "trivy-image-scan-pipeline",
+  },
+];
+
+// Not shown on the site. Move a card into `projects` and add its `repo`
+// once the repository is public.
+export const upcomingProjects: Project[] = [
   {
     title: "Secure GRC Pipeline",
     description:
