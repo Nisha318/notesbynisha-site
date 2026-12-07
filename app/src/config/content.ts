@@ -79,18 +79,14 @@ export const credentials: Credential[] = [
   { name: "CySA+", issuer: "CompTIA", status: "earned" },
   { name: "Security+", issuer: "CompTIA", status: "earned" },
   {
-    name: "AWS Certified DevOps Engineer - Professional",
-    issuer: "AWS",
-    status: "in-progress",
-  },
-  {
     name: "AWS Certified Security - Specialty",
     issuer: "AWS",
     status: "earned",
   },
+  { name: "SecAI+", issuer: "CompTIA", status: "in-progress" },
   {
-    name: "Certified Kubernetes Administrator (CKA)",
-    issuer: "CNCF",
+    name: "Certified GRC Engineer - Practitioner (CGE-P)",
+    issuer: "GRC Engineering Club",
     status: "in-progress",
   },
 ];
@@ -112,6 +108,7 @@ export const projects: Project[] = [
       "Self-healing AWS environment for a fictional financial firm that detects, quarantines, and audits over-privileged IAM roles and public S3 buckets the moment they appear.",
     tags: ["Terraform", "EventBridge", "Lambda", "CloudTrail", "OPA", "Checkov"],
     repo: "operation-sentinel",
+    status: "In progress",
   },
   {
     title: "Cloud Network Segmentation",
