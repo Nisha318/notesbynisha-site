@@ -1,23 +1,23 @@
 import React from "react";
 import {
-  Code2,
-  ShieldCheck,
-  FileCheck2,
-  Boxes,
-  KeyRound,
-  Network,
+  Cloud,
+  Fingerprint,
+  Workflow,
+  ScanSearch,
+  ClipboardCheck,
+  PackageCheck,
   type LucideIcon,
 } from "lucide-react";
 import Section from "./Section";
 import { focusAreas, type FocusArea } from "../config/content";
 
 const icons: Record<FocusArea["icon"], LucideIcon> = {
-  iac: Code2,
-  detect: ShieldCheck,
-  grc: FileCheck2,
-  containers: Boxes,
-  identity: KeyRound,
-  network: Network,
+  cloud: Cloud,
+  identity: Fingerprint,
+  automation: Workflow,
+  exposure: ScanSearch,
+  assurance: ClipboardCheck,
+  supplyChain: PackageCheck,
 };
 
 const Focus: React.FC = () => (
@@ -31,7 +31,7 @@ const Focus: React.FC = () => (
             className="rounded-xl border border-vibranium/20 bg-void-surface p-6 transition-colors duration-200 hover:border-vibranium/60"
           >
             <Icon size={28} className="text-vibranium-glow mb-4" aria-hidden="true" />
-            <h3 className="text-lg font-semibold text-ink mb-2">{area.title}</h3>
+            <h3 className="text-lg font-semibold text-ink text-balance mb-2">{area.title}</h3>
             <p className="text-silver leading-relaxed">{area.description}</p>
           </div>
         );

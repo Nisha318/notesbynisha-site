@@ -52,11 +52,22 @@ const Contact: React.FC = () => {
         className={`grid gap-12 ${site.formspreeId ? "md:grid-cols-2" : ""}`}
       >
         <div>
-          <p className="text-silver text-lg leading-relaxed mb-8 max-w-xl">
-            I am interested in cloud security engineering roles, advisory
-            work, and conversations about building defensible cloud
-            infrastructure. Reach out through any of these.
-          </p>
+          <div className="space-y-5 text-silver text-lg leading-relaxed mb-8 max-w-xl">
+            <p>
+              I’m interested in opportunities across security engineering, cloud
+              infrastructure, identity and access management, vulnerability
+              management, DevSecOps, security automation and technical security
+              assurance.
+            </p>
+            <p>
+              I welcome conversations about engineering challenges, technical
+              collaboration and building practical security solutions that reduce risk
+              and support business operations.
+            </p>
+            <p>
+              Connect with me on LinkedIn or explore my work on GitHub.
+            </p>
+          </div>
           <ul className="space-y-4">
             {channels.map(({ label, href, Icon }) => (
               <li key={label}>
