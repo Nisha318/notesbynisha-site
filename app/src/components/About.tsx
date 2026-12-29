@@ -6,7 +6,7 @@ const About: React.FC = () => {
   const [hasPhoto, setHasPhoto] = useState(true);
 
   return (
-    <Section id="about" eyebrow="About" title="Security that ships with the infrastructure">
+    <Section id="about" eyebrow="About" title="Security engineering grounded in infrastructure and operations">
       <div
         className={`grid gap-12 items-start ${
           hasPhoto ? "md:grid-cols-[1fr_280px]" : ""
@@ -14,24 +14,31 @@ const About: React.FC = () => {
       >
         <div className="space-y-5 text-silver leading-relaxed text-lg max-w-3xl">
           <p>
-            I build and secure cloud infrastructure on AWS. My work sits where
-            infrastructure as code, security services, and compliance meet. I
-            write Terraform that provisions whole environments, wire up
-            AWS-native detection and audit tooling, and map the result to
-            NIST 800-53, the CIS Benchmarks, and MITRE ATT&CK so the evidence
-            is ready when an assessor asks for it.
+            I’m a security engineer with a background in enterprise networking and
+            cloud infrastructure. My work focuses on identity and access management,
+            cloud security, security automation and continuous compliance.
           </p>
           <p>
-            Before cloud engineering I spent years in enterprise networking.
-            From there I moved into governance, risk, and compliance as a
-            senior cybersecurity engineer working with the Risk Management
-            Framework. That mix is why I design for the auditor and the
-            attacker at the same time.
+            My career began in technology education before I transitioned into
+            enterprise networking, cybersecurity engineering and cloud engineering.
+            Years of supporting enterprise environments have given me a practical
+            understanding of how infrastructure operates, how security controls are
+            implemented and how configuration weaknesses can affect the systems they
+            protect.
           </p>
           <p>
-            I taught myself to code as a teenager and I still learn best by
-            building. Most of what you see here started as a lab in my own AWS
-            account, and I write up what I learn on my blog.
+            I use cloud-native security services alongside Terraform, Python,
+            PowerShell and GitHub Actions to engineer preventive, detective and
+            corrective security controls. My DevSecOps work includes integrating
+            security and compliance requirements into infrastructure deployment
+            pipelines through infrastructure as code, policy as code, continuous
+            monitoring and automated remediation.
+          </p>
+          <p>
+            I taught myself to code as a teenager, and I still learn best by
+            building. My independent engineering work focuses on Kubernetes and
+            container security. This site is where I document my technical projects,
+            research and lessons learned along the way.
           </p>
         </div>
 

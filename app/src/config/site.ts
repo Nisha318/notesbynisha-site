@@ -10,7 +10,8 @@ export const site = {
   domain: "notesbynisha.com",
 
   // Short line shown in the hero and reused in social bios.
-  tagline: "Infrastructure you can defend, delivered as code.",
+  tagline:
+    "I secure cloud infrastructure, manage identity and access, and automate security controls using cloud-native services and code to reduce risk and support business operations.",
 
   // Longer line for LinkedIn, the GitHub bio, and page metadata.
   headline:
@@ -18,11 +19,12 @@ export const site = {
 
   // Cycles in the hero typing effect.
   roles: [
-    "Cloud Security Engineer",
-    "Multicloud Security Automation",
-    "Infrastructure as Code",
-    "Compliance Automation",
-    "CISSP",
+    "Cloud Security",
+    "Identity & Access Management",
+    "DevSecOps",
+    "Security Automation",
+    "Vulnerability Management",
+    "Compliance Engineering",
   ],
 
   // Profile links. Leave a value empty to hide it everywhere.

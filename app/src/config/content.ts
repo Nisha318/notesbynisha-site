@@ -2,47 +2,47 @@
 // Keep this file accurate. Only list work that exists and can be verified.
 
 export type FocusArea = {
-  icon: "iac" | "detect" | "grc" | "containers" | "identity" | "network";
+  icon: "cloud" | "identity" | "automation" | "exposure" | "assurance" | "supplyChain";
   title: string;
   description: string;
 };
 
 export const focusAreas: FocusArea[] = [
   {
-    icon: "iac",
-    title: "Infrastructure as Code",
+    icon: "cloud",
+    title: "Cloud & Infrastructure Security",
     description:
-      "Terraform and OpenTofu modules, remote state, per-environment configuration, and drift detection with scheduled plans.",
-  },
-  {
-    icon: "detect",
-    title: "Cloud-native security services",
-    description:
-      "GuardDuty, AWS Config, Inspector, Macie, and CloudTrail, wired into detection, audit, and alerting.",
-  },
-  {
-    icon: "grc",
-    title: "Compliance automation",
-    description:
-      "NIST 800-53 and RMF controls mapped to findings and infrastructure, with MITRE ATT&CK context for each finding.",
-  },
-  {
-    icon: "containers",
-    title: "Containers and Kubernetes",
-    description:
-      "ECS Fargate and EKS workloads, image scanning, and runtime detection with Falco.",
+      "Securing AWS and Azure environments through network segmentation, encryption, infrastructure as code and cloud-native security services, including AWS Security Hub, GuardDuty, Inspector, AWS Config and CloudTrail.",
   },
   {
     icon: "identity",
-        title: "Identity and access",
+    title: "Identity & Access Management",
     description:
-      "Least-privilege IAM roles and policies written in Terraform, and OIDC federation that gives GitHub Actions short-lived AWS credentials with no stored keys.",
+      "Implementing least privilege, identity federation, automated provisioning, conditional access, privileged access controls and access reviews across Microsoft Entra ID, Active Directory and AWS IAM.",
   },
   {
-    icon: "network",
-    title: "Network security",
+    icon: "automation",
+    title: "DevSecOps & Security Automation",
     description:
-      "VPC design, security groups, network ACLs, and flow logs built as segmentation you can verify.",
+      "Engineering preventive, detective and corrective security controls using cloud-native services, Terraform, Python, PowerShell, GitHub Actions and policy as code.",
+  },
+  {
+    icon: "exposure",
+    title: "Vulnerability & Exposure Management",
+    description:
+      "Configuring vulnerability scanners, conducting authenticated assessments, developing dashboards and prioritizing remediation using asset criticality, CVSS, EPSS and CISA’s Known Exploited Vulnerabilities catalog.",
+  },
+  {
+    icon: "assurance",
+    title: "Security Assurance & Compliance Engineering",
+    description:
+      "Assessing security controls against NIST standards, automating evidence collection, monitoring compliance and translating technical findings into business risks and practical remediation recommendations.",
+  },
+  {
+    icon: "supplyChain",
+    title: "Application & Software Supply Chain Security",
+    description:
+      "Building portfolio projects that integrate source code analysis, dependency scanning, secrets detection, container image scanning and software bills of materials into CI/CD pipelines.",
   },
 ];
 
@@ -76,6 +76,7 @@ export const credentials: Credential[] = [
   },
   { name: "CCNA", issuer: "Cisco", status: "earned" },
   { name: "SecurityX", issuer: "CompTIA", status: "earned" },
+  { name: "SecAI+", issuer: "CompTIA", status: "earned" },
   { name: "CySA+", issuer: "CompTIA", status: "earned" },
   { name: "Security+", issuer: "CompTIA", status: "earned" },
   {
@@ -83,7 +84,6 @@ export const credentials: Credential[] = [
     issuer: "AWS",
     status: "earned",
   },
-  { name: "SecAI+", issuer: "CompTIA", status: "in-progress" },
   {
     name: "Certified GRC Engineer - Practitioner (CGE-P)",
     issuer: "GRC Engineering Club",
