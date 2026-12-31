@@ -22,9 +22,9 @@ export const focusAreas: FocusArea[] = [
   },
   {
     icon: "automation",
-    title: "DevSecOps & Security Automation",
+    title: "Security Automation & Engineering",
     description:
-      "Engineering preventive, detective and corrective security controls using cloud-native services, Terraform, Python, PowerShell, GitHub Actions and policy as code.",
+      "Automating cloud security assessments, infrastructure controls and evidence collection using Terraform, Python, PowerShell, cloud-native services and policy as code.",
   },
   {
     icon: "exposure",
@@ -40,9 +40,9 @@ export const focusAreas: FocusArea[] = [
   },
   {
     icon: "supplyChain",
-    title: "Application & Software Supply Chain Security",
+    title: "Application & Container Security",
     description:
-      "Building portfolio projects that integrate source code analysis, dependency scanning, secrets detection, container image scanning and software bills of materials into CI/CD pipelines.",
+      "Identifying security weaknesses in application code, software dependencies and container images through static analysis, secrets detection and vulnerability scanning.",
   },
 ];
 
