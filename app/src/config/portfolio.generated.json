@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "sourceRevision": "9dc197f43d8b117831224a79746fbc15fbd3ee56",
+  "projects": [
+    {
+      "id": "ec2-forensic-evidence-acquisition",
+      "title": "EC2 Forensic Evidence Acquisition",
+      "discipline": "Incident Response",
+      "description": "AWS incident response engineering project demonstrating CloudTrail investigation, forensic evidence acquisition, containment and evidence-preserving infrastructure cleanup.",
+      "technologies": [
+        "Terraform",
+        "CloudTrail",
+        "Athena",
+        "EC2",
+        "S3",
+        "IAM"
+      ],
+      "environment": "Personal AWS sandbox",
+      "status": "Complete",
+      "path": "incident-response/ec2-incident-response/forensic-evidence-acquisition",
+      "publishedDate": "2026-12-30"
+    }
+  ]
+}
